@@ -271,3 +271,4 @@ elif menu_selection == "Delete question":
                 all_questions.pop(q_index)
                 save_questions(all_questions)
                 st.success("Question deleted successfully!")
+
