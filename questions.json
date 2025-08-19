@@ -1,0 +1,145 @@
+[
+    {
+        "question": "which of the following is amutable dataa type?",
+        "options": [
+            "topule",
+            "list",
+            "dictionary",
+            "set"
+        ],
+        "answer": "list"
+    },
+    {
+        "question": "national flower in india",
+        "options": [
+            "rose",
+            "jasmine",
+            "lotus",
+            "black rose"
+        ],
+        "answer": "lotus"
+    },
+    {
+        "question": "who developed python programming language?",
+        "options": [
+            "nienestom",
+            "wickvanrossum",
+            "guiovanrossum",
+            "rasmumlerdof"
+        ],
+        "answer": "nienestom"
+    },
+    {
+        "question": "which keyword is used function in python language?",
+        "options": [
+            "function",
+            "def",
+            "fun",
+            "define"
+        ],
+        "answer": "def"
+    },
+    {
+        "question": "which of these is a python boolean value?",
+        "options": [
+            "yes",
+            "no",
+            "true",
+            "on"
+        ],
+        "answer": "true"
+    },
+    {
+        "question": "which data type is a used store key value?",
+        "options": [
+            "set",
+            "list",
+            "topule",
+            "dictonary"
+        ],
+        "answer": "dictonary"
+    },
+    {
+        "question": "All keys in python are in?",
+        "options": [
+            "capitalized",
+            "lower case",
+            "upper case",
+            "none of the mentioned"
+        ],
+        "answer": "none of the mentioned"
+    },
+    {
+        "question": "who invented telephone?",
+        "options": [
+            "alex grahm bell",
+            "albert",
+            "shelly"
+        ],
+        "answer": "alex grahm bell"
+    },
+    {
+        "question": "todayb day is?",
+        "options": [
+            "monday",
+            "friday"
+        ],
+        "answer": "monday"
+    },
+    {
+        "question": "which is captial in india?",
+        "options": [
+            "delhi",
+            "nepal"
+        ],
+        "answer": "delhi"
+    },
+    {
+        "question": "what does pip stand for python?",
+        "options": [
+            "pip install python",
+            "pip install package",
+            "preferred installer program ",
+            "all the mentioned"
+        ],
+        "answer": "all the mentioned"
+    },
+    {
+        "question": "what is your name?",
+        "options": [
+            "ss",
+            "xx"
+        ],
+        "answer": "ss"
+    },
+    {
+        "question": "Is python case sensitive when dealing with identifier?",
+        "options": [
+            "no",
+            "yes",
+            "machine dependent",
+            "none of the mentioned"
+        ],
+        "answer": "yes"
+    },
+    {
+        "question": "which character is used given single line comment in python?",
+        "options": [
+            "//",
+            "#",
+            "!",
+            "/"
+        ],
+        "answer": "#"
+    },
+    {
+        "question": "which following is not core data type in python programming?",
+        "options": [
+            "tupies",
+            "lists",
+            "class",
+            "dictionary"
+        ],
+        "answer": "class"
+    }
+]
